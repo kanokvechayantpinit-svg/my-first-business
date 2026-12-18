@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART TUTOR | เรียนเก่ง สร้างอนาคต</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans Thai', Arial, sans-serif;
+      background: #f7f8fc;
+      color: #172033;
+      line-height: 1.7;
+    }
+    header {
+      background: #101d3a;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo { font-size: 22px; font-weight: 700; letter-spacing: 0.5px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+      transition: opacity 0.2s;
+    }
+    nav a:hover { opacity: 0.75; }
+    .hero {
+      background: linear-gradient(120deg, #101d3a, #2456a6);
+      color: white;
+      padding: 90px 8%;
+      text-align: center;
+    }
+    .hero h1 { font-size: 40px; margin-bottom: 16px; line-height: 1.3; }
+    .hero p { font-size: 18px; margin-bottom: 28px; opacity: 0.92; }
+    .btn {
+      display: inline-block;
+      background: #ffbd45;
+      color: #172033;
+      padding: 13px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover { background: #ffc966; transform: translateY(-2px); }
+    section { padding: 65px 8%; text-align: center; }
+    h2 { font-size: 30px; margin-bottom: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(23, 32, 51, 0.07);
+    }
+    .card h3 { color: #2456a6; margin-bottom: 10px; font-size: 20px; }
+    .about { background: #eaf0fa; }
+    .contact { background: #101d3a; color: white; }
+    .contact p { margin: 10px 0; font-size: 16px; }
+    footer {
+      background: #0b1429;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 10px; padding: 16px 5%; }
+      nav a { margin: 0 8px; font-size: 14px; }
+      .hero { padding: 65px 6%; }
+      .hero h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SMART TUTOR</div>
+    <nav>
+      <a href="#courses">คอร์สเรียน</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>เปลี่ยนความไม่เข้าใจ<br>ให้กลายเป็นความสำเร็จ</h1>
+      <p>เรียนคณิตศาสตร์ ฟิสิกส์ และภาษาอังกฤษ<br>สอนเข้าใจง่าย เรียนได้ทุกระดับ</p>
+      <a class="btn" href="#contact">สมัครเรียนเลย</a>
+    </div>
+
+    <section id="courses">
+      <h2>คอร์สเรียนของเรา</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>คณิตศาสตร์</h3>
+          <p>ปูพื้นฐาน เพิ่มเกรด และเตรียมสอบแข่งขัน</p>
+        </div>
+        <div class="card">
+          <h3>ฟิสิกส์</h3>
+          <p>เข้าใจหลักการและฝึกแก้โจทย์อย่างเป็นระบบ</p>
+        </div>
+        <div class="card">
+          <h3>ภาษาอังกฤษ</h3>
+          <p>พัฒนาทักษะภาษาและเตรียมสอบ</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>ทำไมต้อง SMART TUTOR?</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>เรียนแบบเข้าใจจริง</h3>
+          <p>อธิบายทีละขั้นตอน ไม่เน้นท่องจำ</p>
+        </div>
+        <div class="card">
+          <h3>เรียนออนไลน์ได้</h3>
+          <p>เรียนได้จากทุกที่ สะดวกและยืดหยุ่น</p>
+        </div>
+        <div class="card">
+          <h3>ดูแลเป็นรายบุคคล</h3>
+          <p>ปรับการสอนให้เหมาะกับผู้เรียน</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>เริ่มต้นพัฒนาตัวเองวันนี้</h2>
+      <p>สนใจสมัครเรียน ติดต่อเราได้เลย</p>
+      <p>LINE: @yourlineid</p>
+      <p>Facebook: facebook.com/yourpage</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 SMART TUTOR. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
